@@ -1,0 +1,27 @@
+
+:root {
+  --bg:#0f1724;
+  --card:#0b1220aa;
+  --glass: rgba(255,255,255,0.08);
+  --accent-1: #7b61ff;
+  --accent-2: #00d4ff;
+  --glass-border: rgba(255,255,255,0.12);
+  --gap:1.25rem;
+  --radius:14px;
+  --text:#e6eef8;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(123,97,255,0.08), transparent 8%),
+              linear-gradient(180deg, #071127 0%, #081827 50%, #051018 100%);
+  color:var(--text);
+  padding:2rem;
+  display:flex;
+  gap:2rem;
+  align-items:flex-start;
+  justify-content:center;
+}
+

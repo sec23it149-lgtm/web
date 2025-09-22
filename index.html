@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Styling Techniques Showcase</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container" role="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <h1 class="gradient-text">Styling Techniques Showcase</h1>
+          <p class="muted">
+            A compact demo of modern CSS techniques: animated gradients, floating elements, typography scales,
+            buttons, glass morphism, 3D cards, animated borders and more.
+          </p>
+          <div class="row" style="margin-top:1rem">
+            <button class="btn btn-gradient">Explore</button>
+            <button class="btn btn-ghost">Live Edit</button>
+            <button class="btn btn-glow">Focus Glow</button>
+          </div>
+        </div>
+        <div style="width:320px">
+          <div class="card glass" style="padding:1rem;">
+            <div class="inner">
+              <div style="display:flex;gap:0.6rem;align-items:center">
+                <div style="width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#7b61ff,#00d4ff);box-shadow:0 8px 30px rgba(123,97,255,0.15)"></div>
+                <div>
+                  <div style="font-weight:700">Floating Card</div>
+                  <div style="font-size:0.85rem;opacity:0.85">Glass morphism + floating</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Floating elements -->
+      <div class="floaters" aria-hidden="true">
+        <div class="floater"></div>
+        <div class="floater small ghost"></div>
+        <div class="floater small"></div>
+      </div>
+    </section>
+
+    <!-- TYPOGRAPHY -->
+    <section class="typography">
+      <div class="type-sample">
+        <h2>Font Scale</h2>
+        <div class="scale">
+          <p style="font-size:1.6rem;font-weight:800">Display - 1.6rem</p>
+          <p style="font-size:1.2rem;font-weight:700">Heading - 1.2rem</p>
+          <p style="font-size:1rem;font-weight:600">Subhead - 1rem</p>
+          <p style="font-size:0.9rem;opacity:0.9">Body - 0.9rem</p>
+        </div>
+      </div>
+
+      <div class="type-sample">
+        <h2>Gradient Text & Interactive</h2>
+        <p class="gradient-text">Gradient headline using background-clip + text-transparent</p>
+        <p style="margin-top:0.6rem">Try the interactive examples below:</p>
+        <div style="margin-top:0.6rem">
+          <span class="interactive">Hover me</span>
+          <span style="width:8px;display:inline-block"></span>
+          <span class="interactive" style="background:linear-gradient(90deg,#ffd36b,#ff7ab6);padding:.35rem .6rem;border-radius:8px">Lift</span>
+        </div>
+      </div>
+
+      <!-- Buttons -->
+      <div style="grid-column:1/-1;background:transparent;padding:1rem;border-radius:12px;display:flex;flex-direction:column;gap:.6rem">
+        <h3>Button Variations</h3>
+        <div class="buttons">
+          <button class="btn btn-ghost">Ghost</button>
+          <button class="btn btn-gradient">Gradient</button>
+          <button class="btn btn-glow">Glow</button>
+          <button class="btn btn-anim">Animated Gradient</button>
+        </div>
+      </div>
+
+      <!-- Cards -->
+      <div style="grid-column:1/-1">
+        <h3>Card Layouts</h3>
+        <div class="cards">
+          <article class="card glass">
+            <div class="inner">
+              <div style="font-weight:700">Glass Morphism</div>
+              <div class="muted" style="margin-top:0.4rem">backdrop-filter + soft border</div>
+            </div>
+          </article>
+
+          <article class="card plate">
+            <div class="inner">
+              <div class="content" style="transform:translateZ(16px);">
+                <div style="font-weight:700">3D Transform</div>
+                <div class="muted">hover to tilt</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card border-anim">
+            <div style="background:linear-gradient(180deg,#071127,#081827);border-radius:12px;padding:1rem;color:var(--text)">
+              <div style="font-weight:700">Animated Border</div>
+              <div class="muted">conic-gradient border using pseudo element</div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Gallery -->
+      <div style="grid-column:1/-1">
+        <h3>Gradient Gallery</h3>
+        <div class="gallery">
+          <div class="swatch animate" style="background:linear-gradient(135deg,#7b61ff,#00d4ff);"><div class="label">Indigo → Cyan</div></div>
+          <div class="swatch animate" style="background:linear-gradient(135deg,#ff7ab6,#ffd36b);"><div class="label">Pink → Gold</div></div>
+          <div class="swatch animate" style="background:linear-gradient(135deg,#36d1dc,#5b86e5);"><div class="label">Teal → Blue</div></div>
+          <div class="swatch" style="background:linear-gradient(135deg,#00b09b,#96c93d);"><div class="label">Green → Lime</div></div>
+          <div class="swatch" style="background:linear-gradient(135deg,#ff512f,#dd2476);"><div class="label">Coral → Magenta</div></div>
+        </div>
+      </div>
+
+      <!-- Animations -->
+      <div style="grid-column:1/-1">
+        <h3>Animation Showcase</h3>
+        <div class="anim-showcase">
+          <div class="chip float">Float</div>
+          <div class="chip pulse">Pulse</div>
+          <div class="chip spin">Rotate</div>
+          <div class="chip" style="transform:scale(1.08);">Scale</div>
+        </div>
+      </div>
+    </section>
+
+    <footer style="margin-top:0.6rem;color:rgba(255,255,255,0.6);font-size:0.9rem">
+      Built with pure HTML/CSS/JS — tweak variables in styles.css to explore different palettes and radii.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
